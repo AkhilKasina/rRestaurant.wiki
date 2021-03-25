@@ -1,8 +1,8 @@
-# Welcome to the rRestaurant wiki!
+# rRestaurant wiki!
 
-## Run our code, instead of hit play in VScode
+## Manually run our code
 1. Open terminal
-2. cd <<project folder>>
+2. cd Restaurant
 3. Enter follow:
 
 - For Mac:
