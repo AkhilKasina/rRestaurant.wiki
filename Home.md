@@ -2,7 +2,7 @@
 
 ## Run our code, instead of hit play in VScode
 1. Open terminal
-2. cd <project folder>
+2. cd <<project folder>>
 3. Enter follow:
 
 - For Mac:
