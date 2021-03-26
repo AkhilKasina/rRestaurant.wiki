@@ -2,7 +2,7 @@
 
 ## Manually run our code
 1. Open terminal
-2. cd Restaurant
+2. Change directory to GitHub repository: `cd rRestaurant`
 3. Enter follow:
 
 - For Mac:
