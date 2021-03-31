@@ -11,6 +11,20 @@ Domain/HomePage: `http://localhost:8080`
 
 Login: `/login`
 
+SignUp: `/signup`
+
+# Folder Structure
+
+### HTML & CSS & SQL Resources
+*src/main/resources*
+
+- HTML stay in `templates` folder
+
+- CSS and images stay `static` folder
+
+### Java Controllers & Models
+*src/main/java/com/softwarestudiogroup1/uts/eRestaurant*
+
 # Manually run our code
 1. Open terminal
 2. Change directory to GitHub repository: `cd rRestaurant`
