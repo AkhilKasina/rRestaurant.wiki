@@ -6,7 +6,8 @@
 
 - Customer
 - CustomerBooking
-- MenuItem
+- BookingItem
+- Item
 
 
 - Manager
